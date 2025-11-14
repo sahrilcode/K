@@ -1,0 +1,15 @@
+{
+  "name": "𝙕𝙓𝘾 - 𝗦𝗮𝗵𝗿𝗶𝗹 𝗶𝗹𝘆𝘀𝗺 㑒",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.cjs",
+    "dev": "node index.cjs"
+  },
+  "author": "SahrilRzy",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.6",
+    "@hapi/boom": "^10.0.0",
+    "pino": "^8.0.0"
+  }
+}
